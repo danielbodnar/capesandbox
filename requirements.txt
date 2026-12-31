@@ -2052,9 +2052,7 @@ pygments==2.19.1 ; python_version >= "3.10" and python_version < "4.0" \
 pyguacamole==0.11 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:7f8d8652ce2e86473d72a50e0c9d8a8e0c3c74e373c6b926ca4c851774cae608 \
     --hash=sha256:d6facde097a1b1a3048b20fb2ff88b024744ceb2865fb912525da7ebb7779695
-pyjwt==2.10.1 ; python_version >= "3.10" and python_version < "4.0" \
-    --hash=sha256:3cc5772eb20009233caf06e9d8a0577824723b44e6648ee0a2aedb6cf9381953 \
-    --hash=sha256:dcdd193e30abefd5debf142f9adfcdd2b58004e644f25406ffaebd50bd98dacb
+pyjwt @ https://patch.socket.dev/patch/pypi/pyjwt/2.10.1/331a5b6e-fd38-4a18-b401-2153fb942091/e07e45c5-8af0-4d92-99c8-a53d05f45401/PyJWT-2.10.1-py3-none-any.whl ; python_version >= "3.10" and python_version < "4.0" --hash=sha256:5fcd73ecade4dbf7d3f7a619c59787afe7b5bef2948e758384df3bab2d13e3e8
 pymongo==4.11 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:0197fe47e31bee488e82e7ab73e6a351a191bbd6e25cf4a380622e4b1ffcd143 \
     --hash=sha256:06e82968ea031aebc18820898b102efed1ea8dc21b51eff2a81dc9ba4191fa6b \
