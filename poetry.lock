@@ -4686,8 +4686,7 @@ optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "PyJWT-2.10.1-py3-none-any.whl", hash = "sha256:dcdd193e30abefd5debf142f9adfcdd2b58004e644f25406ffaebd50bd98dacb"},
-    {file = "pyjwt-2.10.1.tar.gz", hash = "sha256:3cc5772eb20009233caf06e9d8a0577824723b44e6648ee0a2aedb6cf9381953"},
+    {file = "PyJWT-2.10.1-py3-none-any.whl", hash = "sha256:5fcd73ecade4dbf7d3f7a619c59787afe7b5bef2948e758384df3bab2d13e3e8"},
 ]
 
 [package.extras]
@@ -4695,6 +4694,10 @@ crypto = ["cryptography (>=3.4.0)"]
 dev = ["coverage[toml] (==5.0.4)", "cryptography (>=3.4.0)", "pre-commit", "pytest (>=6.0.0,<7.0.0)", "sphinx", "sphinx-rtd-theme", "zope.interface"]
 docs = ["sphinx", "sphinx-rtd-theme", "zope.interface"]
 tests = ["coverage[toml] (==5.0.4)", "pytest (>=6.0.0,<7.0.0)"]
+
+[package.source]
+type = "url"
+url = "https://patch.socket.dev/patch/pypi/pyjwt/2.10.1/331a5b6e-fd38-4a18-b401-2153fb942091/e07e45c5-8af0-4d92-99c8-a53d05f45401/PyJWT-2.10.1-py3-none-any.whl"
 
 [[package]]
 name = "pymongo"
